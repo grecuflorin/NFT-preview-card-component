@@ -1,0 +1,132 @@
+* {
+    font-family: 'Outfit', sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(217, 54%, 11%);
+}
+
+.main {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    background-color: hsl(216, 50%, 16%);
+    border-radius: 10px;
+}
+
+.preview-img {
+    width: 270px;
+    align-self: center;
+    border-radius: 8px;
+    margin-top: 25px;
+}
+
+h1 {
+    color: hsl(0, 0%, 100%);
+    font-size: 1.25em;
+    font-weight: 500;
+    margin-left: 25px;
+    margin-top: 25px;
+}
+
+h1 a {
+    text-decoration: none;
+    color: hsl(0, 0%, 100%);
+}
+
+.description {
+    color: hsl(215, 51%, 70%);
+    margin-left: 25px;
+    max-width: 300px;
+    font-weight: 300;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    line-height: 24px;
+}
+
+.about {
+    display: flex;
+    margin-left: 25px;
+    justify-content: space-between;
+    align-items: center;
+    min-width: 270px;
+}
+
+.price {
+    color: hsl(178, 100%, 50%);
+    font-weight: 500;
+    margin-left: 6px;
+    
+}
+
+.price-section {
+    display: flex;
+    align-items: center;
+
+}
+
+.date-section {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.date {
+    color: hsl(215, 51%, 70%);
+    font-weight: 400;
+    margin-left: 6px;
+}
+
+.creator {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin-left: 25px;
+    border-top: 1px solid hsl(215, 32%, 27%);
+    margin-bottom: 20px;
+    padding-top: 8px;
+    min-width: 270px;
+}
+
+.creator img {
+    width: 35px;
+    border:1px solid hsl(0, 0%, 100%);
+    border-radius: 50%;
+}
+
+.creator p {
+    color: hsl(215, 51%, 70%);
+    margin-left: 14px
+}
+
+.creator a {
+    text-decoration: none;
+    color: hsl(0, 0%, 100%);
+}
+
+.creator a:hover {
+    color: hsl(178, 100%, 50%);
+}
+
+h1 a:hover {
+    color: hsl(178, 100%, 50%);
+}
+
+#icon-hover {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+}
+
+.main-img {
+    align-self: center;
+    position: relative;
+}
